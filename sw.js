@@ -1,6 +1,6 @@
 // Guarda la app en el teléfono para usarla sin internet.
 // Con internet, baja la versión nueva en segundo plano.
-const CACHE = 'brule-v1';
+const CACHE = 'frances-v2';
 const CORE = ['./', 'index.html', 'manifest.json', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
